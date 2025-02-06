@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python test_mistral_vision.py:*)",
+      "Bash(pip install:*)",
+      "Bash(MISTRAL_API_KEY=\"wLPUfXWoAovn2itX6F8U5zTg4lp87EoY\" python test_mistral_vision.py)",
+      "WebSearch",
+      "Bash(python test_ram_extraction.py:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(mkdir:*)",
+      "Bash(move mistral_plays_pokemon.py mistral_pokemon )",
+      "Bash(move enhanced_mistral_pokemon.py mistral_pokemon )",
+      "Bash(move test_mistral_vision.py mistral_pokemon )",
+      "Bash(move:*)",
+      "Bash(move pokemon_address_scan.log mistral_pokemon )",
+      "Bash(move working_pokemon_reader.lua mistral_pokemon )",
+      "Bash(move pokemon_emerald_data.json mistral_pokemon )",
+      "Bash(move enhanced_game_status.json mistral_pokemon )",
+      "Bash(move working_enhanced_reader.lua mistral_pokemon)",
+      "Bash(mv:*)",
+      "Bash(rm:*)",
+      "Bash(python:*)"
+    ],
+    "defaultMode": "acceptEdits",
+    "additionalDirectories": [
+      "C:\\Users\\pierr"
+    ]
+  }
+}
